@@ -25,7 +25,7 @@
 Thumbs.db
 ehthumbs.db
 Desktop.ini
-.RECYCLE.BIN/
+$RECYCLE.BIN/
 .DS_Store
 
 # IDE / editor files
