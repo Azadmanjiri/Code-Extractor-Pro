@@ -77,6 +77,14 @@ select {
   gap: 2px;
 }
 
+.app-logo {
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex: none;
+}
+
 .title {
   font-size: 18pt;
   font-weight: 700;
