@@ -1,0 +1,14 @@
+{
+  "name": "code-extractor-pro",
+  "private": true,
+  "version": "2.0.0",
+  "description": "Desktop app that consolidates a project's source files into a single txt/json/md document (Tauri 2 + Rust)",
+  "scripts": {
+    "tauri": "tauri",
+    "dev": "tauri dev",
+    "build": "tauri build"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "2.13.1"
+  }
+}

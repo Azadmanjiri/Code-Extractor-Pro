@@ -5,6 +5,17 @@
 # Tauri generated files
 /gen/schemas/
 
+# Node / Tauri CLI
+/node_modules/
+/dist/
+
+# Installers produced locally
+*.msi
+*.dmg
+*.AppImage
+*.deb
+*.rpm
+
 # Environment variables
 .env
 .env.local
@@ -14,7 +25,7 @@
 Thumbs.db
 ehthumbs.db
 Desktop.ini
-$RECYCLE.BIN/
+.RECYCLE.BIN/
 .DS_Store
 
 # IDE / editor files

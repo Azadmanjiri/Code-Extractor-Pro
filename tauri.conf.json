@@ -34,6 +34,19 @@
       "icons/128x128@2x.png",
       "icons/icon.icns",
       "icons/icon.ico"
-    ]
+    ],
+    "publisher": "M. Azadmanjiri",
+    "copyright": "Copyright © 2026 M. Azadmanjiri",
+    "category": "DeveloperTool",
+    "shortDescription": "Extract and consolidate code from projects or single files.",
+    "longDescription": "Code Extractor Pro walks a project folder (or a single file), collects the source files you care about and writes them into one txt, json or md document — ready to paste into a chat with an AI assistant. Filter by extension, exclude build folders, and watch progress live.",
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser"
+      }
+    },
+    "macOS": {
+      "minimumSystemVersion": "10.15"
+    }
   }
 }
