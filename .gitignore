@@ -18,8 +18,24 @@
 
 # Environment variables
 .env
+.env.*
+!.env.example
 .env.local
 .env.*.local
+
+# App data (settings, saved projects) - never commit personal data
+settings.json
+projects.json
+.code_extractor_pro/
+
+# Extracted output documents (contain full project paths and source)
+*_extract_*.txt
+*_extract_*.json
+*_extract_*.md
+
+# Keys and certificates
+*.pem
+*.key
 
 # OS thumbnails / cache
 Thumbs.db
